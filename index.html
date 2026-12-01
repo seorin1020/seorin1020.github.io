@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Seorin Yoon</title>
-  <meta name="description" content="Seorin Yoon's personal homepage">
+  <meta name="description" content="Seorin Yoon - Software undergraduate at Sungkyunkwan University, interested in 3D avatars and speech-driven facial animation.">
   <style>
     * { box-sizing: border-box; }
     body {
@@ -35,6 +35,8 @@
     main { max-width: 760px; margin: 0 auto; padding: 20px; }
     section { padding: 24px 0; border-bottom: 1px solid #eee; }
     h2 { margin-top: 0; font-size: 1.3rem; }
+    h3 { margin: 16px 0 4px; font-size: 1.05rem; }
+    .meta { color: #555; font-size: 0.92rem; margin: 0 0 4px; }
     ul { padding-left: 20px; }
     footer { text-align: center; padding: 24px; color: #666; font-size: 0.9rem; }
   </style>
@@ -53,21 +55,45 @@
   <main>
     <section id="about">
       <h2>About</h2>
-      <p>여기에 자기소개를 씁니다. 관심 분야나 지금 하고 있는 일을 두세 문장 정도로 적으면 됩니다.</p>
+      <p>I am an undergraduate student in the Department of Software at Sungkyunkwan University. My recent work has focused on 3D avatar reconstruction and speech-driven facial animation, mainly through literature review, algorithm analysis, and small hands-on experiments.</p>
+      <p>Research interests: 3D Gaussian Splatting, facial Action Units (AU), prosody and facial expression, XR avatars.</p>
     </section>
 
     <section id="education">
       <h2>Education</h2>
       <ul>
-        <li>Sungkyunkwan University, B.S. in Software (2025 – present)</li>
+        <li>Sungkyunkwan University, B.S. in Software (Mar 2025 – present)</li>
       </ul>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
+
+      <h3>Affective XR Avatar Research Project</h3>
+      <p class="meta">Industry–academia collaborative project, Sungkyunkwan University · May 2026 – Sep 2026</p>
       <ul>
-        <li>프로젝트 이름 — 한 줄 설명</li>
-        <li>프로젝트 이름 — 한 줄 설명</li>
+        <li>Participated in a multi-institution project on emotion-aware XR avatar agents.</li>
+        <li>Reviewed papers on 3D Gaussian Splatting–based avatars and mesh extraction, and wrote worked numerical examples of core algorithms.</li>
+        <li>Surveyed speech-driven facial animation methods and evaluation metrics (e.g., AU F1, SyncNet).</li>
+      </ul>
+
+      <h3>Prosody and Facial AU Analysis</h3>
+      <p class="meta">Team research study · 2026 (in progress)</p>
+      <ul>
+        <li>Analyzing how prosodic features relate to facial Action Unit activation across emotion intensity levels, using the MEAD dataset.</li>
+        <li>Extracted AU features with OpenFace and contributed to data preprocessing.</li>
+      </ul>
+
+      <h3>Single-Cycle CPU in Verilog</h3>
+      <p class="meta">Computer Architecture course project</p>
+      <ul>
+        <li>Implemented a single-cycle CPU for the TSC instruction set in Verilog.</li>
+      </ul>
+
+      <h3>Event Guide App Service Design</h3>
+      <p class="meta">Creative Convergence Design course project</p>
+      <ul>
+        <li>Designed an event guide app for cultural venues such as baseball stadiums, addressing digital exclusion and safety issues through field research, personas, and prototyping.</li>
       </ul>
     </section>
 
